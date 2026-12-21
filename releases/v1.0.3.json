@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "app": "ProxyManager",
+  "bundleId": "com.lwl.ProxyManager",
+  "version": "1.0.3",
+  "build": "56",
+  "tag": "v1.0.3",
+  "title": "ProxyManager v1.0.3",
+  "notes": "## ProxyManager v1.0.3 (Build 56)\n\n### 更新内容\n- feat: remove MenuBarExtra outer transparent border and polish main popover UI (3b7f61d)\n\n### 内核版本\n- Xray: `v26.3.27`\n- GOST: `v3.2.6`\n- 架构: `arm64`\n- 源码提交: `3b7f61d`",
+  "prerelease": false,
+  "publishedAt": "2026-12-21T04:09:03Z",
+  "sourceCommit": "3b7f61d",
+  "minSystemVersion": "14.0",
+  "releasePageURL": "https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.0.3",
+  "sha256URL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.3/ProxyManager-1.0.3.sha256",
+  "assets": [
+    {
+      "name": "ProxyManager-1.0.3-arm64.zip",
+      "kind": "zip",
+      "arch": "arm64",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.3/ProxyManager-1.0.3-arm64.zip",
+      "size": 26389526,
+      "sha256": "bf781427925fbd7bc9bd238b49b1664508b700e709d1ea0e66925bcbdfc8d475"
+    },
+    {
+      "name": "ProxyManager-1.0.3-arm64.dmg",
+      "kind": "dmg",
+      "arch": "arm64",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.3/ProxyManager-1.0.3-arm64.dmg",
+      "size": 30808307,
+      "sha256": "d8109abdfc0e5ec53c70c7b72901c6bce905bc4e044a1426a723767131229bea"
+    }
+  ],
+  "cores": {
+    "xray": {
+      "version": "26.3.27",
+      "assets": [
+        {
+          "name": "xray-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.3/xray-darwin-arm64.zip",
+          "size": 10524875,
+          "sha256": "9530bc72ae63e22248fd64dd0409095e0d270887015c01bec487659497f4bcfa"
+        }
+      ]
+    },
+    "gost": {
+      "version": "3.2.6",
+      "assets": [
+        {
+          "name": "gost-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.3/gost-darwin-arm64.zip",
+          "size": 11581736,
+          "sha256": "47bf01c4c6934c702fcb5d5b77028ac42754e5cdecb2c2772f1f76d5eb5753cb"
+        }
+      ]
+    }
+  }
+}

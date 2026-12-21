@@ -2,26 +2,26 @@
 
 ProxyManager macOS 应用与内核热更新发布仓库。
 
-## 最新版本：`v1.0.2` (Build `55`)
+## 最新版本：`v1.0.3` (Build `56`)
 
-- 发布时间：`2026-12-21T04:01:56Z`
+- 发布时间：`2026-12-21T04:09:03Z`
 - 最低系统要求：macOS 14.0+
-- Release 页面：[v1.0.2](https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.0.2)
+- Release 页面：[v1.0.3](https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.0.3)
 - 热更新清单：[`latest.json`](https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/latest.json)
 
 ### 下载产物
 
 | 文件 | 架构 | 大小 | SHA-256 |
 | --- | --- | --- | --- |
-| [ProxyManager-1.0.2-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.2/ProxyManager-1.0.2-arm64.zip) | `arm64` | 25.11 MB | `82d488907aea6bed125cc3ef175b21c782f973c13df30d6fcc48198961f95949` |
-| [ProxyManager-1.0.2-arm64.dmg](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.2/ProxyManager-1.0.2-arm64.dmg) | `arm64` | 29.47 MB | `c36d46399aafd7113c2d2b2d20d04580427c65abe4f61ee4c139d7dce73f6ae2` |
+| [ProxyManager-1.0.3-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.3/ProxyManager-1.0.3-arm64.zip) | `arm64` | 25.17 MB | `bf781427925fbd7bc9bd238b49b1664508b700e709d1ea0e66925bcbdfc8d475` |
+| [ProxyManager-1.0.3-arm64.dmg](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.3/ProxyManager-1.0.3-arm64.dmg) | `arm64` | 29.38 MB | `d8109abdfc0e5ec53c70c7b72901c6bce905bc4e044a1426a723767131229bea` |
 
 ### 内核热更新产物
 
 | 内核 | 版本 | 文件 | SHA-256 |
 | --- | --- | --- | --- |
-| `xray` | `v26.3.27` | [xray-darwin-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.2/xray-darwin-arm64.zip) | `b592201e4e5163584da70833f4d522d27309688b50401eb81917ba7387695f3d` |
-| `gost` | `v3.2.6` | [gost-darwin-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.2/gost-darwin-arm64.zip) | `f5fca35982c397e5aaab80a8836db2705f6223719f308c3347f5861e61614486` |
+| `xray` | `v26.3.27` | [xray-darwin-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.3/xray-darwin-arm64.zip) | `9530bc72ae63e22248fd64dd0409095e0d270887015c01bec487659497f4bcfa` |
+| `gost` | `v3.2.6` | [gost-darwin-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.3/gost-darwin-arm64.zip) | `47bf01c4c6934c702fcb5d5b77028ac42754e5cdecb2c2772f1f76d5eb5753cb` |
 
 ### 应用内热更新配置
 
