@@ -2,33 +2,33 @@
   "schemaVersion": 1,
   "app": "ProxyManager",
   "bundleId": "com.lwl.ProxyManager",
-  "version": "1.0.1",
-  "build": "53",
-  "tag": "v1.0.1",
-  "title": "ProxyManager v1.0.1",
-  "notes": "## ProxyManager v1.0.1 (Build 53)\n\n### 更新内容\n- fix: handle empty bash arrays safely under macOS Bash 3.2 set -u (b4efb47)\n\n### 内核版本\n- Xray: `v26.3.27`\n- GOST: `v3.2.6`\n- 架构: `arm64`\n- 源码提交: `b4efb47`",
+  "version": "1.0.2",
+  "build": "55",
+  "tag": "v1.0.2",
+  "title": "ProxyManager v1.0.2",
+  "notes": "## ProxyManager v1.0.2 (Build 55)\n\n### 更新内容\n- feat: redesign settings sidebar for zero-flicker toggle, compact icon rail, floating drawer, and top tab strip (0e51e76)\n\n### 内核版本\n- Xray: `v26.3.27`\n- GOST: `v3.2.6`\n- 架构: `arm64`\n- 源码提交: `0e51e76`",
   "prerelease": false,
-  "publishedAt": "2026-12-21T02:56:32Z",
-  "sourceCommit": "b4efb47",
+  "publishedAt": "2026-12-21T04:01:56Z",
+  "sourceCommit": "0e51e76",
   "minSystemVersion": "14.0",
-  "releasePageURL": "https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.0.1",
-  "sha256URL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.1/ProxyManager-1.0.1.sha256",
+  "releasePageURL": "https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.0.2",
+  "sha256URL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.2/ProxyManager-1.0.2.sha256",
   "assets": [
     {
-      "name": "ProxyManager-1.0.1-arm64.zip",
+      "name": "ProxyManager-1.0.2-arm64.zip",
       "kind": "zip",
       "arch": "arm64",
-      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.1/ProxyManager-1.0.1-arm64.zip",
-      "size": 26257429,
-      "sha256": "ca22b768f2c63fdad77e2ba63e87c494e3a367d0edfe3be1a3c6c3d041dc4151"
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.2/ProxyManager-1.0.2-arm64.zip",
+      "size": 26332610,
+      "sha256": "82d488907aea6bed125cc3ef175b21c782f973c13df30d6fcc48198961f95949"
     },
     {
-      "name": "ProxyManager-1.0.1-arm64.dmg",
+      "name": "ProxyManager-1.0.2-arm64.dmg",
       "kind": "dmg",
       "arch": "arm64",
-      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.1/ProxyManager-1.0.1-arm64.dmg",
-      "size": 30580219,
-      "sha256": "248db71606612822ed247c421fc2f23730ceaad1f2ffae5e1c04933d9b940a0e"
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.2/ProxyManager-1.0.2-arm64.dmg",
+      "size": 30897625,
+      "sha256": "c36d46399aafd7113c2d2b2d20d04580427c65abe4f61ee4c139d7dce73f6ae2"
     }
   ],
   "cores": {
@@ -39,9 +39,9 @@
           "name": "xray-darwin-arm64.zip",
           "kind": "zip",
           "arch": "arm64",
-          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.1/xray-darwin-arm64.zip",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.2/xray-darwin-arm64.zip",
           "size": 10524875,
-          "sha256": "1f6c5fe9726e52ed09c992b484298a169d4999b33c0f457fef94ca3300dd2226"
+          "sha256": "b592201e4e5163584da70833f4d522d27309688b50401eb81917ba7387695f3d"
         }
       ]
     },
@@ -52,9 +52,9 @@
           "name": "gost-darwin-arm64.zip",
           "kind": "zip",
           "arch": "arm64",
-          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.1/gost-darwin-arm64.zip",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.2/gost-darwin-arm64.zip",
           "size": 11581736,
-          "sha256": "4d74941454997575ef75f8f64cc80f4c0448d194888e344327388c589a8e1517"
+          "sha256": "f5fca35982c397e5aaab80a8836db2705f6223719f308c3347f5861e61614486"
         }
       ]
     }
