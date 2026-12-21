@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "app": "ProxyManager",
+  "bundleId": "com.lwl.ProxyManager",
+  "version": "1.0.1",
+  "build": "53",
+  "tag": "v1.0.1",
+  "title": "ProxyManager v1.0.1",
+  "notes": "## ProxyManager v1.0.1 (Build 53)\n\n### 更新内容\n- feat: optimize hot updates via proxy_manager_release and add release publish pipeline (63acf28)\n- feat: add macOS Wi-Fi PAC automation, visual PAC rule editor, hot updates, and auto-upgrade (#5) (d6df089)\n- 支持直接配置 HTTP/HTTPS 上游代理节点与 macOS 系统全局 HTTP 代理 (#3) (1e65c65)\n- 修复 macOS 表单端口输入框标签、选中侧边栏徽标对比度与端口千分位格式 (#2) (8b4edf2)\n- 优化配置加密、多机只读不冲突同步与现代 macOS 界面和设置 (#1) (0b62220)\n- Add fixed proxy port bindings (a44e1df)\n- Enable and verify PAC system proxy (b9c4206)\n- Add DMG packaging and Sparkle updates (2f330fe)\n- Improve PAC settings and fix performance (2425d12)\n- Improve macOS app settings and menu UI (6bdab02)\n\n### 内核版本\n- Xray: `v26.3.27`\n- GOST: `v3.2.6`\n- 架构: `arm64`\n- 源码提交: `63acf28`",
+  "prerelease": false,
+  "publishedAt": "2026-12-21T02:54:47Z",
+  "sourceCommit": "63acf28",
+  "minSystemVersion": "14.0",
+  "releasePageURL": "https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.0.1",
+  "sha256URL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.1/ProxyManager-1.0.1.sha256",
+  "assets": [
+    {
+      "name": "ProxyManager-1.0.1-arm64.zip",
+      "kind": "zip",
+      "arch": "arm64",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.1/ProxyManager-1.0.1-arm64.zip",
+      "size": 26257429,
+      "sha256": "8fe5a9d24c2f76e2086723df689ef9f4fd2abf52562f830e4c450d8d6804581e"
+    },
+    {
+      "name": "ProxyManager-1.0.1-arm64.dmg",
+      "kind": "dmg",
+      "arch": "arm64",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.1/ProxyManager-1.0.1-arm64.dmg",
+      "size": 30580222,
+      "sha256": "43e99bf3a93607ee922b3d724f802478fb4904dfff6defdd6cb298642b91fc5c"
+    }
+  ],
+  "cores": {
+    "xray": {
+      "version": "26.3.27",
+      "assets": [
+        {
+          "name": "xray-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.1/xray-darwin-arm64.zip",
+          "size": 10524875,
+          "sha256": "b31d38721cad63df40f6b3c42028c8a61b9459c080e381314263f1a9f4f02bf8"
+        }
+      ]
+    },
+    "gost": {
+      "version": "3.2.6",
+      "assets": [
+        {
+          "name": "gost-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.0.1/gost-darwin-arm64.zip",
+          "size": 11581736,
+          "sha256": "8dfd866b8739caab4290b082a1db4a4622c543e226908a4e972c8e3aa9f1a9a1"
+        }
+      ]
+    }
+  }
+}
