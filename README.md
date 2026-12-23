@@ -2,12 +2,12 @@
 
 ProxyManager 跨平台（macOS 菜单栏应用 + Linux CLI & 内置 Web 控制台）与内核热更新发布仓库。
 
-## 最新版本：`v1.2.0` (Build `59`)
+## 最新版本：`v1.2.1` (Build `60`)
 
-- 发布时间：`2026-12-21T14:25:11Z`
+- 发布时间：`2026-12-23T12:04:48Z`
 - macOS 最低系统要求：macOS 14.0+
 - Linux 支持架构：`amd64` (x86_64) / `arm64` (aarch64)，静态编译零依赖，内置 Web UI 与 systemd 服务管理
-- Release 页面：[v1.2.0](https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.2.0)
+- Release 页面：[v1.2.1](https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.2.1)
 - 热更新清单：[`latest.json`](https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/latest.json)
 
 ### Linux 一键安装与配置开机自启服务
@@ -28,22 +28,22 @@ curl -fsSL https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/
 
 | 文件 | 架构 | 大小 | SHA-256 |
 | --- | --- | --- | --- |
-| [ProxyManager-1.2.0-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.0/ProxyManager-1.2.0-arm64.zip) | `arm64` | 25.27 MB | `9e6f245dcd17b6d2a1bd84919ec9f690de0bccb40535e42c0f1e99088f238a0c` |
-| [ProxyManager-1.2.0-arm64.dmg](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.0/ProxyManager-1.2.0-arm64.dmg) | `arm64` | 29.54 MB | `808abecc3bebd0ad1695397e24801c6dbdd5f727399d89937277e6026b682474` |
+| [ProxyManager-1.2.1-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.1/ProxyManager-1.2.1-arm64.zip) | `arm64` | 25.25 MB | `23fc7d1435e8b9ca014a644fa24c6011c63601e02f4e00d42ad5aa5a73898b70` |
+| [ProxyManager-1.2.1-arm64.dmg](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.1/ProxyManager-1.2.1-arm64.dmg) | `arm64` | 29.56 MB | `e07376d5ad299347d8e2dea608d260aeb385fa27f7ddf90dff458c361d39dbac` |
 
 ### Linux 下载产物（CLI + 内置 Web 服务）
 
 | 文件 | 架构 | 大小 | SHA-256 |
 | --- | --- | --- | --- |
-| [proxymanager-1.2.0-linux-amd64.tar.gz](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.0/proxymanager-1.2.0-linux-amd64.tar.gz) | `linux/amd64` | 3.03 MB | `fc70a9d1150177a61e81633e3f9bce8bb6ced6037279b202efd23ae35161ef1c` |
-| [proxymanager-1.2.0-linux-arm64.tar.gz](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.0/proxymanager-1.2.0-linux-arm64.tar.gz) | `linux/arm64` | 2.76 MB | `0a0cf9e10c16fcb7f6d28972d99e8521cdbc7f005d3d65ac000a5239f749b4df` |
+| [proxymanager-1.2.1-linux-amd64.tar.gz](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.1/proxymanager-1.2.1-linux-amd64.tar.gz) | `linux/amd64` | 3.03 MB | `b25286bc0a434f2752256bb4e45934a69f9e6cf97147e6cac79cc3f5925cbf7a` |
+| [proxymanager-1.2.1-linux-arm64.tar.gz](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.1/proxymanager-1.2.1-linux-arm64.tar.gz) | `linux/arm64` | 2.76 MB | `627cb7c363ff718149487a4ce21c7b500b8a3607077c37c821aa64702dc06116` |
 
 ### 内核热更新产物
 
 | 内核 | 版本 | 文件 | SHA-256 |
 | --- | --- | --- | --- |
-| `xray` | `v26.3.27` | [xray-darwin-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.0/xray-darwin-arm64.zip) | `bbc504ce7961bbabab0ebc0af580e732a73db72590fc02305edad5420bec663a` |
-| `gost` | `v3.2.6` | [gost-darwin-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.0/gost-darwin-arm64.zip) | `a9a1173620276163b6256409fd49421c6b872643cf13938b8afef3567a4de201` |
+| `xray` | `v26.3.27` | [xray-darwin-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.1/xray-darwin-arm64.zip) | `a7f0362bd175b366db9313d53040a7fa2c726d4787214d9a1528c04e6044fd3f` |
+| `gost` | `v3.2.6` | [gost-darwin-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.1/gost-darwin-arm64.zip) | `aab729e0633a6a867dc40c736b530986484abf093f55d04f9c778c1dd582738f` |
 
 ### 热更新说明
 
