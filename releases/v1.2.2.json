@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "app": "ProxyManager",
+  "bundleId": "com.lwl.ProxyManager",
+  "version": "1.2.2",
+  "build": "61",
+  "tag": "v1.2.2",
+  "title": "ProxyManager v1.2.2",
+  "notes": "## ProxyManager v1.2.2 (Build 61)\n\n### 更新内容\n- perf(sync,crypto): eliminate main-thread lag, fix cross-Mac iCloud Drive peer discovery, and add one-click diagnostic log bundler (v1.2.2) (f20bca6)\n\n### 内核版本\n- Xray: `v26.3.27`\n- GOST: `v3.2.6`\n- 架构: `arm64`\n- 源码提交: `f20bca6`",
+  "prerelease": false,
+  "publishedAt": "2026-12-25T10:20:40Z",
+  "sourceCommit": "f20bca6",
+  "minSystemVersion": "14.0",
+  "releasePageURL": "https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.2.2",
+  "sha256URL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.2/ProxyManager-1.2.2.sha256",
+  "assets": [
+    {
+      "name": "ProxyManager-1.2.2-arm64.zip",
+      "kind": "zip",
+      "arch": "arm64",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.2/ProxyManager-1.2.2-arm64.zip",
+      "size": 26627897,
+      "sha256": "66cb865dd975e4be36e1938ea7e632002491d603d1962517c7bb50ce41858338",
+      "os": "darwin"
+    },
+    {
+      "name": "ProxyManager-1.2.2-arm64.dmg",
+      "kind": "dmg",
+      "arch": "arm64",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.2/ProxyManager-1.2.2-arm64.dmg",
+      "size": 31051222,
+      "sha256": "4cd59a88eaab4e83887c9967e3072c40d1c43a6717f769a5d3c663e4feb399ef",
+      "os": "darwin"
+    }
+  ],
+  "linux": {
+    "installScriptURL": "https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/install_linux.sh",
+    "assets": [
+      {
+        "name": "proxymanager-1.2.2-linux-amd64.tar.gz",
+        "kind": "tar.gz",
+        "arch": "amd64",
+        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.2/proxymanager-1.2.2-linux-amd64.tar.gz",
+        "size": 3172502,
+        "sha256": "f55fdce6d6192aebe290e6b00635eef6e7199ae93f4eda2c53d10d1eab3bafdd",
+        "os": "linux"
+      },
+      {
+        "name": "proxymanager-1.2.2-linux-arm64.tar.gz",
+        "kind": "tar.gz",
+        "arch": "arm64",
+        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.2/proxymanager-1.2.2-linux-arm64.tar.gz",
+        "size": 2897094,
+        "sha256": "56aa0a052b43b61722db6001936162c3e3c709791d9cd8fa1d01b4a527a34439",
+        "os": "linux"
+      }
+    ]
+  },
+  "cores": {
+    "xray": {
+      "version": "26.3.27",
+      "assets": [
+        {
+          "name": "xray-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.2/xray-darwin-arm64.zip",
+          "size": 10524875,
+          "sha256": "48dc5d1169614f5765c4bf2c3c0aebc847754d0e4839e6c1562458d2aa4fc590"
+        }
+      ]
+    },
+    "gost": {
+      "version": "3.2.6",
+      "assets": [
+        {
+          "name": "gost-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.2.2/gost-darwin-arm64.zip",
+          "size": 11581736,
+          "sha256": "b43c1bc96fc8411b61bb16c191f65631294a174a0a1145c68ad51bbe3b084814"
+        }
+      ]
+    }
+  }
+}
