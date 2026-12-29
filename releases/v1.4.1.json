@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "app": "ProxyManager",
+  "bundleId": "com.lwl.ProxyManager",
+  "version": "1.4.1",
+  "build": "65",
+  "tag": "v1.4.1",
+  "title": "ProxyManager v1.4.1",
+  "notes": "- 优化 macOS 升级体验，彻底消除每次更新后弹出「login 钥匙串密码」授权框的问题：将本机自动密钥与已保存同步口令改存于硬件绑定的本地加密保险库（~/.local-vault.json，0600 权限 + IOPlatformUUID 派生 AES-256-GCM 密钥），不再受 ad-hoc 签名升级后 CDHash 变化影响\n- 旧版本（<= v1.4.0）保存在系统钥匙串中的密钥/口令会在首次启动时自动一次性无感迁移并清理旧条目，后续所有升级均免输密码\n- 未开启加密时启动不再访问旧钥匙串；同时在应用更新资产匹配中排除 sing-box 内核包",
+  "prerelease": false,
+  "publishedAt": "2026-12-29T11:38:18Z",
+  "sourceCommit": "56ed167",
+  "minSystemVersion": "14.0",
+  "releasePageURL": "https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.4.1",
+  "sha256URL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.1/ProxyManager-1.4.1.sha256",
+  "assets": [
+    {
+      "name": "ProxyManager-1.4.1-arm64.zip",
+      "kind": "zip",
+      "arch": "arm64",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.1/ProxyManager-1.4.1-arm64.zip",
+      "size": 39236417,
+      "sha256": "b294daa9d7fcd77361ecbf7c7bb51ed4b017db25b9b28940d90d4bc620118f11",
+      "os": "darwin"
+    },
+    {
+      "name": "ProxyManager-1.4.1-arm64.dmg",
+      "kind": "dmg",
+      "arch": "arm64",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.1/ProxyManager-1.4.1-arm64.dmg",
+      "size": 44974183,
+      "sha256": "0e01df8bd41a73e6ba9172c3225d1ea84742ed727cecf064e3969c31111cb358",
+      "os": "darwin"
+    }
+  ],
+  "linux": {
+    "installScriptURL": "https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/install_linux.sh",
+    "assets": [
+      {
+        "name": "proxymanager-1.4.1-linux-amd64.tar.gz",
+        "kind": "tar.gz",
+        "arch": "amd64",
+        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.1/proxymanager-1.4.1-linux-amd64.tar.gz",
+        "size": 3182559,
+        "sha256": "6b1c7c674e6effe75278f013a52f47d37f5bd5904ed69024eff171c8ba5d8b40",
+        "os": "linux"
+      },
+      {
+        "name": "proxymanager-1.4.1-linux-arm64.tar.gz",
+        "kind": "tar.gz",
+        "arch": "arm64",
+        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.1/proxymanager-1.4.1-linux-arm64.tar.gz",
+        "size": 2905190,
+        "sha256": "ab16cf234dd2167dec8f8b2bbd52ec3a306bfa4af83d6fc8680e50571f4598f5",
+        "os": "linux"
+      }
+    ]
+  },
+  "cores": {
+    "xray": {
+      "version": "26.3.27",
+      "assets": [
+        {
+          "name": "xray-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.1/xray-darwin-arm64.zip",
+          "size": 10524875,
+          "sha256": "3b8f8c365bfe772e3e2c1909634c651217a4caa3d335fb463a7c3f68378043d7"
+        }
+      ]
+    },
+    "gost": {
+      "version": "3.2.6",
+      "assets": [
+        {
+          "name": "gost-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.1/gost-darwin-arm64.zip",
+          "size": 11581736,
+          "sha256": "4a5416d6ffca3a2b24db98f006087eed19b20bcc77eeb16b1cecb2d8c6eaf24b"
+        }
+      ]
+    },
+    "sing-box": {
+      "version": "1.12.25",
+      "assets": [
+        {
+          "name": "sing-box-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.1/sing-box-darwin-arm64.zip",
+          "size": 12532669,
+          "sha256": "1be120874d163585f5f50ecfa8909330f6059d4a0fad1c085358fbcd46b26dfa"
+        }
+      ]
+    }
+  }
+}
