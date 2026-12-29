@@ -327,9 +327,38 @@ install_gost_core() {
     warn "自动下载 GOST 失败（可能受网络影响），可稍后在 Web UI「热升级与维护」中一键安装。"
 }
 
+install_singbox_core() {
+    if [[ -x "$DATA_DIR/cores/sing-box" ]] || command -v sing-box >/dev/null 2>&1; then
+        ok "已检测到 sing-box 内核，跳过重复下载"
+        return
+    fi
+    log "正在下载 Linux (${ARCH}) sing-box 内核..."
+    local sb_url
+    sb_url="$(curl -fsSL --connect-timeout 15 "https://api.github.com/repos/SagerNet/sing-box/releases/latest" 2>/dev/null \
+        | grep -oE "https://github\.com/SagerNet/sing-box/releases/download/[^\"]+-linux-${ARCH}\.tar\.gz" | head -n 1 || true)"
+    if [[ -z "$sb_url" ]]; then
+        sb_url="https://github.com/SagerNet/sing-box/releases/download/v1.12.25/sing-box-1.12.25-linux-${ARCH}.tar.gz"
+    fi
+    local sb_tar="$WORK_DIR/sing-box.tar.gz"
+    if curl -fsSL --retry 2 --connect-timeout 20 "$sb_url" -o "$sb_tar"; then
+        mkdir -p "$WORK_DIR/singbox_out"
+        tar -C "$WORK_DIR/singbox_out" -xzf "$sb_tar"
+        local sb_bin
+        sb_bin="$(find "$WORK_DIR/singbox_out" -type f -name sing-box | head -n 1)"
+        if [[ -n "$sb_bin" && -f "$sb_bin" ]]; then
+            mv -f "$sb_bin" "$DATA_DIR/cores/sing-box"
+            chmod 0755 "$DATA_DIR/cores/sing-box"
+            ok "sing-box 内核安装完成 ($("$DATA_DIR/cores/sing-box" version 2>/dev/null | head -n 1 || echo ok))"
+            return
+        fi
+    fi
+    warn "自动下载 sing-box 失败（可能受网络影响），可稍后在 Web UI「热升级与维护」中一键安装。"
+}
+
 if [[ "$INSTALL_CORES" -eq 1 ]]; then
     install_xray_core
     install_gost_core
+    install_singbox_core
 fi
 
 # Configure & enable systemd service (survives reboot!)

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "app": "ProxyManager",
+  "bundleId": "com.lwl.ProxyManager",
+  "version": "1.4.0",
+  "build": "64",
+  "tag": "v1.4.0",
+  "title": "ProxyManager v1.4.0",
+  "notes": "- 新增原生 AnyTLS 协议支持（anytls://），集成 sing-box v1.12.25 内核并支持热更新、零中断重载与回滚\n- 修复 Hysteria2 链接（hysteria2:// / hy2://）带 /? 查询路径解析失败的问题，兼容默认端口 443、IPv6 与 URL 编码密码\n- 升级 Xray 26+ Hysteria2 配置格式（protocol/network=hysteria + hysteriaSettings），并将 insecure=1 / obfs=salamander 的 Hysteria2 自动路由至 sing-box\n- macOS 与 Linux（CLI / Web UI / install_linux.sh）同步完整支持 AnyTLS 筛选、预览、配置生成与内核热更新",
+  "prerelease": false,
+  "publishedAt": "2026-12-29T11:31:41Z",
+  "sourceCommit": "96f0cfa",
+  "minSystemVersion": "14.0",
+  "releasePageURL": "https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.4.0",
+  "sha256URL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.0/ProxyManager-1.4.0.sha256",
+  "assets": [
+    {
+      "name": "ProxyManager-1.4.0-arm64.zip",
+      "kind": "zip",
+      "arch": "arm64",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.0/ProxyManager-1.4.0-arm64.zip",
+      "size": 39224328,
+      "sha256": "cc549381a5c06ab5ce9dd18117c359e9d6f8fcf6602046a9a2497858cbebeebf",
+      "os": "darwin"
+    },
+    {
+      "name": "ProxyManager-1.4.0-arm64.dmg",
+      "kind": "dmg",
+      "arch": "arm64",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.0/ProxyManager-1.4.0-arm64.dmg",
+      "size": 44988506,
+      "sha256": "6c481b3d405a51e33905e0e71b055bbad5f5371b4a8eb491b4059c3f3f089dba",
+      "os": "darwin"
+    }
+  ],
+  "linux": {
+    "installScriptURL": "https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/install_linux.sh",
+    "assets": [
+      {
+        "name": "proxymanager-1.4.0-linux-amd64.tar.gz",
+        "kind": "tar.gz",
+        "arch": "amd64",
+        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.0/proxymanager-1.4.0-linux-amd64.tar.gz",
+        "size": 3182558,
+        "sha256": "721e66d7e75d0707bb17a3956dc3b19f2cedaa3dabc1ebd38c5addad5116500c",
+        "os": "linux"
+      },
+      {
+        "name": "proxymanager-1.4.0-linux-arm64.tar.gz",
+        "kind": "tar.gz",
+        "arch": "arm64",
+        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.0/proxymanager-1.4.0-linux-arm64.tar.gz",
+        "size": 2905192,
+        "sha256": "230ecce1ef39863aef2a35cba23bf9850e4bfa684053ea08cdde6c319b48f784",
+        "os": "linux"
+      }
+    ]
+  },
+  "cores": {
+    "xray": {
+      "version": "26.3.27",
+      "assets": [
+        {
+          "name": "xray-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.0/xray-darwin-arm64.zip",
+          "size": 10524875,
+          "sha256": "22172a7e0b1864a3caf85bae323831baba8704beb9c71fb9f0d6a00d3bfcb40a"
+        }
+      ]
+    },
+    "gost": {
+      "version": "3.2.6",
+      "assets": [
+        {
+          "name": "gost-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.0/gost-darwin-arm64.zip",
+          "size": 11581736,
+          "sha256": "f37ded4fbc703fc174765fc9b0475477ee946f06af7d0e156d0eab28ec84bcab"
+        }
+      ]
+    },
+    "sing-box": {
+      "version": "1.12.25",
+      "assets": [
+        {
+          "name": "sing-box-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.0/sing-box-darwin-arm64.zip",
+          "size": 12532669,
+          "sha256": "5d14cf5017402786833ee1984478f69bca17f0ef90a448f30aef5e8495e4ea44"
+        }
+      ]
+    }
+  }
+}
