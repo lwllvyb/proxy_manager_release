@@ -2,12 +2,12 @@
 
 ProxyManager 跨平台（macOS 菜单栏应用 + Linux CLI & 内置 Web 控制台）与内核热更新发布仓库。
 
-## 最新版本：`v1.4.1` (Build `65`)
+## 最新版本：`v1.5.0` (Build `66`)
 
-- 发布时间：`2026-12-29T11:38:18Z`
+- 发布时间：`2027-01-01T15:33:26Z`
 - macOS 最低系统要求：macOS 14.0+
 - Linux 支持架构：`amd64` (x86_64) / `arm64` (aarch64)，静态编译零依赖，内置 Web UI 与 systemd 服务管理
-- Release 页面：[v1.4.1](https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.4.1)
+- Release 页面：[v1.5.0](https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.5.0)
 - 热更新清单：[`latest.json`](https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/latest.json)
 
 ### Linux 一键安装与配置开机自启服务
@@ -28,23 +28,23 @@ curl -fsSL https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/
 
 | 文件 | 架构 | 大小 | SHA-256 |
 | --- | --- | --- | --- |
-| [ProxyManager-1.4.1-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.1/ProxyManager-1.4.1-arm64.zip) | `arm64` | 37.42 MB | `b294daa9d7fcd77361ecbf7c7bb51ed4b017db25b9b28940d90d4bc620118f11` |
-| [ProxyManager-1.4.1-arm64.dmg](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.1/ProxyManager-1.4.1-arm64.dmg) | `arm64` | 42.89 MB | `0e01df8bd41a73e6ba9172c3225d1ea84742ed727cecf064e3969c31111cb358` |
+| [ProxyManager-1.5.0-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.5.0/ProxyManager-1.5.0-arm64.zip) | `arm64` | 37.74 MB | `cc2f0cb55ff7d4ed36e9c00abbce1e0c7f702a73a0a6557d4bd849dd56905200` |
+| [ProxyManager-1.5.0-arm64.dmg](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.5.0/ProxyManager-1.5.0-arm64.dmg) | `arm64` | 43.33 MB | `7ac3902ba8ff14f9e24dc9c1593e715737f8b9f2a5e7459cabee0894baed60e5` |
 
 ### Linux 下载产物（CLI + 内置 Web 服务）
 
 | 文件 | 架构 | 大小 | SHA-256 |
 | --- | --- | --- | --- |
-| [proxymanager-1.4.1-linux-amd64.tar.gz](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.1/proxymanager-1.4.1-linux-amd64.tar.gz) | `linux/amd64` | 3.04 MB | `6b1c7c674e6effe75278f013a52f47d37f5bd5904ed69024eff171c8ba5d8b40` |
-| [proxymanager-1.4.1-linux-arm64.tar.gz](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.1/proxymanager-1.4.1-linux-arm64.tar.gz) | `linux/arm64` | 2.77 MB | `ab16cf234dd2167dec8f8b2bbd52ec3a306bfa4af83d6fc8680e50571f4598f5` |
+| [proxymanager-1.5.0-linux-amd64.tar.gz](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.5.0/proxymanager-1.5.0-linux-amd64.tar.gz) | `linux/amd64` | 3.04 MB | `8d019d91cf9b94b1d12ab50aa426ce747d9e4e3d443a134cf06b94ff5b3fcd46` |
+| [proxymanager-1.5.0-linux-arm64.tar.gz](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.5.0/proxymanager-1.5.0-linux-arm64.tar.gz) | `linux/arm64` | 2.77 MB | `a958d4247a0748f24f2c430674018ae1f01bfc4ec8ff58e038fc7a8651ee5ab5` |
 
 ### 内核热更新产物
 
 | 内核 | 版本 | 文件 | SHA-256 |
 | --- | --- | --- | --- |
-| `xray` | `v26.3.27` | [xray-darwin-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.1/xray-darwin-arm64.zip) | `3b8f8c365bfe772e3e2c1909634c651217a4caa3d335fb463a7c3f68378043d7` |
-| `gost` | `v3.2.6` | [gost-darwin-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.1/gost-darwin-arm64.zip) | `4a5416d6ffca3a2b24db98f006087eed19b20bcc77eeb16b1cecb2d8c6eaf24b` |
-| `sing-box` | `v1.12.25` | [sing-box-darwin-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.4.1/sing-box-darwin-arm64.zip) | `1be120874d163585f5f50ecfa8909330f6059d4a0fad1c085358fbcd46b26dfa` |
+| `xray` | `v26.3.27` | [xray-darwin-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.5.0/xray-darwin-arm64.zip) | `216f1e316f87103f86530c1471e9ad434de9c0361128d4581720007611b6c2a3` |
+| `gost` | `v3.2.6` | [gost-darwin-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.5.0/gost-darwin-arm64.zip) | `ca0c672f676449d14b0bb0db68a4770de4512b6fe0a5a0a382d5dc20ba42ee80` |
+| `sing-box` | `v1.12.25` | [sing-box-darwin-arm64.zip](https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.5.0/sing-box-darwin-arm64.zip) | `0cc7898e2f2e3e9b4fe37ce36e1fca314e8237cdfae51b03196eb2614b3f44cf` |
 
 ### 热更新说明
 

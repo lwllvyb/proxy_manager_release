@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "app": "ProxyManager",
+  "bundleId": "com.lwl.ProxyManager",
+  "version": "1.5.0",
+  "build": "66",
+  "tag": "v1.5.0",
+  "title": "ProxyManager v1.5.0",
+  "notes": "- 新增基于 `sing-box` 的 **Local VPN (TUN 全流量隧道)** 能力（支持 VLESS / Hysteria2 / AnyTLS / HTTP/HTTPS 全协议，支持 `mixed`/`system`/`gvisor` 栈、FakeIP、分流 DNS、`.srs` 二进制规则集与 Clash API 实时遥测）\n- macOS 菜单栏新增 Local VPN 控制卡片（状态指示、实时上下行速率/内存/连接数、无感热切换节点）及设置页 TUN 配置项，与系统代理 / Wi-Fi PAC 自动互斥\n- 新增 `gost`（`relay://` / `relay+tls://`）自动本地回环桥接生命周期管理，所有协议保持标准\n- 支持无付费签名下的 macOS TUN 提权启动与免密码自动清理退出，同时预留 macOS System Extension / iOS `NEPacketTunnelProvider` 共享架构",
+  "prerelease": false,
+  "publishedAt": "2027-01-01T15:33:26Z",
+  "sourceCommit": "32651a2",
+  "minSystemVersion": "14.0",
+  "releasePageURL": "https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.5.0",
+  "sha256URL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.5.0/ProxyManager-1.5.0.sha256",
+  "assets": [
+    {
+      "name": "ProxyManager-1.5.0-arm64.zip",
+      "kind": "zip",
+      "arch": "arm64",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.5.0/ProxyManager-1.5.0-arm64.zip",
+      "size": 39573407,
+      "sha256": "cc2f0cb55ff7d4ed36e9c00abbce1e0c7f702a73a0a6557d4bd849dd56905200",
+      "os": "darwin"
+    },
+    {
+      "name": "ProxyManager-1.5.0-arm64.dmg",
+      "kind": "dmg",
+      "arch": "arm64",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.5.0/ProxyManager-1.5.0-arm64.dmg",
+      "size": 45431948,
+      "sha256": "7ac3902ba8ff14f9e24dc9c1593e715737f8b9f2a5e7459cabee0894baed60e5",
+      "os": "darwin"
+    }
+  ],
+  "linux": {
+    "installScriptURL": "https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/install_linux.sh",
+    "assets": [
+      {
+        "name": "proxymanager-1.5.0-linux-amd64.tar.gz",
+        "kind": "tar.gz",
+        "arch": "amd64",
+        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.5.0/proxymanager-1.5.0-linux-amd64.tar.gz",
+        "size": 3182561,
+        "sha256": "8d019d91cf9b94b1d12ab50aa426ce747d9e4e3d443a134cf06b94ff5b3fcd46",
+        "os": "linux"
+      },
+      {
+        "name": "proxymanager-1.5.0-linux-arm64.tar.gz",
+        "kind": "tar.gz",
+        "arch": "arm64",
+        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.5.0/proxymanager-1.5.0-linux-arm64.tar.gz",
+        "size": 2905188,
+        "sha256": "a958d4247a0748f24f2c430674018ae1f01bfc4ec8ff58e038fc7a8651ee5ab5",
+        "os": "linux"
+      }
+    ]
+  },
+  "cores": {
+    "xray": {
+      "version": "26.3.27",
+      "assets": [
+        {
+          "name": "xray-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.5.0/xray-darwin-arm64.zip",
+          "size": 10524875,
+          "sha256": "216f1e316f87103f86530c1471e9ad434de9c0361128d4581720007611b6c2a3"
+        }
+      ]
+    },
+    "gost": {
+      "version": "3.2.6",
+      "assets": [
+        {
+          "name": "gost-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.5.0/gost-darwin-arm64.zip",
+          "size": 11581736,
+          "sha256": "ca0c672f676449d14b0bb0db68a4770de4512b6fe0a5a0a382d5dc20ba42ee80"
+        }
+      ]
+    },
+    "sing-box": {
+      "version": "1.12.25",
+      "assets": [
+        {
+          "name": "sing-box-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.5.0/sing-box-darwin-arm64.zip",
+          "size": 12532669,
+          "sha256": "0cc7898e2f2e3e9b4fe37ce36e1fca314e8237cdfae51b03196eb2614b3f44cf"
+        }
+      ]
+    }
+  }
+}
