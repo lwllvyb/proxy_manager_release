@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "app": "ProxyManager",
+  "bundleId": "com.lwl.ProxyManager",
+  "version": "1.6.2",
+  "build": "69",
+  "tag": "v1.6.2",
+  "title": "ProxyManager v1.6.2",
+  "notes": "- 修复 iOS Packet Tunnel 把日志和缓存写到主应用目录，扩展无法写入而启动失败的问题。\n- 远程规则集不再因为 FakeIP 生成的 cache.db 被误判为已缓存。\n- 将 geosite-cn、geoip-cn、geosite-ads 打进应用和隧道扩展，国内直连和广告拦截不必在启动时从 GitHub 下载。\n- 诊断包会记录系统的最后断开原因，便于区分签名权限问题和扩展内部启动失败。\n- 仍为未签名 IPA；安装仍需要能保留 Network Extension 和 App Group 权限的签名方式。GOST UDP/QUIC 仍未实现。",
+  "prerelease": false,
+  "publishedAt": "2027-01-02T01:41:24Z",
+  "sourceCommit": "58e2714",
+  "minSystemVersion": "14.0",
+  "releasePageURL": "https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.6.2",
+  "sha256URL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/ProxyManager-1.6.2.sha256",
+  "assets": [
+    {
+      "name": "ProxyManager-1.6.2-arm64.zip",
+      "kind": "zip",
+      "arch": "arm64",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/ProxyManager-1.6.2-arm64.zip",
+      "size": 39872503,
+      "sha256": "03b414ffa91593af878ee9576f07012211c131bd0a974c04e9d7cd5bb4a3fe3b",
+      "os": "darwin"
+    },
+    {
+      "name": "ProxyManager-1.6.2-arm64.dmg",
+      "kind": "dmg",
+      "arch": "arm64",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/ProxyManager-1.6.2-arm64.dmg",
+      "size": 45610727,
+      "sha256": "42341aab3c719c3725c2e6009575cb82d34066bafcfd4578df20261edcb50eb6",
+      "os": "darwin"
+    }
+  ],
+  "linux": {
+    "installScriptURL": "https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/install_linux.sh",
+    "assets": [
+      {
+        "name": "proxymanager-1.6.2-linux-amd64.tar.gz",
+        "kind": "tar.gz",
+        "arch": "amd64",
+        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/proxymanager-1.6.2-linux-amd64.tar.gz",
+        "size": 3182557,
+        "sha256": "0257a1ce0c8f1b8d77113cf44a60efe2412af33361d2f96e42ada4d7bbac8115",
+        "os": "linux"
+      },
+      {
+        "name": "proxymanager-1.6.2-linux-arm64.tar.gz",
+        "kind": "tar.gz",
+        "arch": "arm64",
+        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/proxymanager-1.6.2-linux-arm64.tar.gz",
+        "size": 2905190,
+        "sha256": "79055134037d3fb0126005bff3068f0cfb323028115f551d569d6c4579a9460f",
+        "os": "linux"
+      }
+    ]
+  },
+  "cores": {
+    "xray": {
+      "version": "26.3.27",
+      "assets": [
+        {
+          "name": "xray-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/xray-darwin-arm64.zip",
+          "size": 10524875,
+          "sha256": "03d4c9e5556d264dec360178a5aaabc658e993127b9291e479f2d0980e728587"
+        }
+      ]
+    },
+    "gost": {
+      "version": "3.2.6",
+      "assets": [
+        {
+          "name": "gost-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/gost-darwin-arm64.zip",
+          "size": 11581736,
+          "sha256": "2530c3d272e50b1c63caa4f93391258edc36a83dac40aea277d5588fd0bb5ea7"
+        }
+      ]
+    },
+    "sing-box": {
+      "version": "1.12.25",
+      "assets": [
+        {
+          "name": "sing-box-darwin-arm64.zip",
+          "kind": "zip",
+          "arch": "arm64",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/sing-box-darwin-arm64.zip",
+          "size": 12532669,
+          "sha256": "fe849e3b632483404419364f6e1cbcb321bf6b0ed64c76a539d4ccc921ca8b58"
+        }
+      ]
+    }
+  }
+}

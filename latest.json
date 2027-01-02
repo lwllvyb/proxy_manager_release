@@ -2,34 +2,34 @@
   "schemaVersion": 1,
   "app": "ProxyManager",
   "bundleId": "com.lwl.ProxyManager",
-  "version": "1.6.1",
-  "build": "68",
-  "tag": "v1.6.1",
-  "title": "ProxyManager v1.6.1",
-  "notes": "- iOS 诊断包补齐 tunnel.log、rule-hits.log、脱敏 TUN 配置、规则和 VPN 状态；缺失时写明原因。\n- 修复隧道尚未连上就记录启动成功，以及启动中重复启动。\n- iOS 首页按 Shadowrocket 布局，合并 Nodes 页；未连接时可固定选择节点，并自动测延迟。\n- Hysteria2 未测到 UDP 延迟时显示 UDP，不误报超时。\n- 诊断导出脱敏 Reality short_id、JSON uuid 和 username。\n- 仍为未签名 IPA；安装仍需要能保留 Network Extension 权限的签名方式。GOST UDP/QUIC 仍未实现。",
+  "version": "1.6.2",
+  "build": "69",
+  "tag": "v1.6.2",
+  "title": "ProxyManager v1.6.2",
+  "notes": "- 修复 iOS Packet Tunnel 把日志和缓存写到主应用目录，扩展无法写入而启动失败的问题。\n- 远程规则集不再因为 FakeIP 生成的 cache.db 被误判为已缓存。\n- 将 geosite-cn、geoip-cn、geosite-ads 打进应用和隧道扩展，国内直连和广告拦截不必在启动时从 GitHub 下载。\n- 诊断包会记录系统的最后断开原因，便于区分签名权限问题和扩展内部启动失败。\n- 仍为未签名 IPA；安装仍需要能保留 Network Extension 和 App Group 权限的签名方式。GOST UDP/QUIC 仍未实现。",
   "prerelease": false,
-  "publishedAt": "2027-01-01T17:09:53Z",
-  "sourceCommit": "63ebcc5",
+  "publishedAt": "2027-01-02T01:41:24Z",
+  "sourceCommit": "58e2714",
   "minSystemVersion": "14.0",
-  "releasePageURL": "https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.6.1",
-  "sha256URL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.1/ProxyManager-1.6.1.sha256",
+  "releasePageURL": "https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.6.2",
+  "sha256URL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/ProxyManager-1.6.2.sha256",
   "assets": [
     {
-      "name": "ProxyManager-1.6.1-arm64.zip",
+      "name": "ProxyManager-1.6.2-arm64.zip",
       "kind": "zip",
       "arch": "arm64",
-      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.1/ProxyManager-1.6.1-arm64.zip",
-      "size": 39739033,
-      "sha256": "b852f7da7268fdd8a9999905f5c203f3cf37a28ca237858428fa4a2f88b9e219",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/ProxyManager-1.6.2-arm64.zip",
+      "size": 39872503,
+      "sha256": "03b414ffa91593af878ee9576f07012211c131bd0a974c04e9d7cd5bb4a3fe3b",
       "os": "darwin"
     },
     {
-      "name": "ProxyManager-1.6.1-arm64.dmg",
+      "name": "ProxyManager-1.6.2-arm64.dmg",
       "kind": "dmg",
       "arch": "arm64",
-      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.1/ProxyManager-1.6.1-arm64.dmg",
-      "size": 45392205,
-      "sha256": "590c473074cd3f7bbee2dd0c1724c9b6933aca03aec282a386894f3767aed85c",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/ProxyManager-1.6.2-arm64.dmg",
+      "size": 45610727,
+      "sha256": "42341aab3c719c3725c2e6009575cb82d34066bafcfd4578df20261edcb50eb6",
       "os": "darwin"
     }
   ],
@@ -37,21 +37,21 @@
     "installScriptURL": "https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/install_linux.sh",
     "assets": [
       {
-        "name": "proxymanager-1.6.1-linux-amd64.tar.gz",
+        "name": "proxymanager-1.6.2-linux-amd64.tar.gz",
         "kind": "tar.gz",
         "arch": "amd64",
-        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.1/proxymanager-1.6.1-linux-amd64.tar.gz",
-        "size": 3182559,
-        "sha256": "e4081de799c85df6151378356effb41a4127d9c6caaaf5400f2e38647f755a4c",
+        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/proxymanager-1.6.2-linux-amd64.tar.gz",
+        "size": 3182557,
+        "sha256": "0257a1ce0c8f1b8d77113cf44a60efe2412af33361d2f96e42ada4d7bbac8115",
         "os": "linux"
       },
       {
-        "name": "proxymanager-1.6.1-linux-arm64.tar.gz",
+        "name": "proxymanager-1.6.2-linux-arm64.tar.gz",
         "kind": "tar.gz",
         "arch": "arm64",
-        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.1/proxymanager-1.6.1-linux-arm64.tar.gz",
+        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/proxymanager-1.6.2-linux-arm64.tar.gz",
         "size": 2905190,
-        "sha256": "06afcca911a33f6cf5483d1ab7843798e282a9a5a1370f8a95a5527c37f498f2",
+        "sha256": "79055134037d3fb0126005bff3068f0cfb323028115f551d569d6c4579a9460f",
         "os": "linux"
       }
     ]
@@ -64,9 +64,9 @@
           "name": "xray-darwin-arm64.zip",
           "kind": "zip",
           "arch": "arm64",
-          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.1/xray-darwin-arm64.zip",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/xray-darwin-arm64.zip",
           "size": 10524875,
-          "sha256": "15620477d74710a131f396270afc86a6728ac0f87d3cd6683cac98954cfca5f1"
+          "sha256": "03d4c9e5556d264dec360178a5aaabc658e993127b9291e479f2d0980e728587"
         }
       ]
     },
@@ -77,9 +77,9 @@
           "name": "gost-darwin-arm64.zip",
           "kind": "zip",
           "arch": "arm64",
-          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.1/gost-darwin-arm64.zip",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/gost-darwin-arm64.zip",
           "size": 11581736,
-          "sha256": "debd758df9b61627c95a80b495275836460cff10f97a05e38cc436b585e6180d"
+          "sha256": "2530c3d272e50b1c63caa4f93391258edc36a83dac40aea277d5588fd0bb5ea7"
         }
       ]
     },
@@ -90,9 +90,9 @@
           "name": "sing-box-darwin-arm64.zip",
           "kind": "zip",
           "arch": "arm64",
-          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.1/sing-box-darwin-arm64.zip",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/sing-box-darwin-arm64.zip",
           "size": 12532669,
-          "sha256": "dbb1a30aa15bb7ced41b62313c78c4eb645815cbdead1a7419ce16e306474644"
+          "sha256": "fe849e3b632483404419364f6e1cbcb321bf6b0ed64c76a539d4ccc921ca8b58"
         }
       ]
     }
