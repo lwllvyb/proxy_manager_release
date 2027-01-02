@@ -1,0 +1,79 @@
+{
+  "name": "ProxyManager",
+  "identifier": "com.lwl.ProxyManager.source",
+  "sourceURL": "https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/ios-source.json",
+  "subtitle": "ProxyManager iOS 未签名 IPA 软件源",
+  "description": "订阅此源后，全能签（GBox）、轻松签（ESign）、Feather 与 AltStore 会自动列出 ProxyManager 的 iOS IPA。新版本发布即可一键下载并签名安装，无需再手动查找 GitHub Release 附件。",
+  "iconURL": "https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/icons/proxymanager-ios.png",
+  "apps": [
+    {
+      "name": "ProxyManager",
+      "bundleIdentifier": "com.lwl.ProxyManager",
+      "developerName": "lwllvyb",
+      "subtitle": "Shadowrocket 风格的 iOS 代理与本地 VPN",
+      "localizedDescription": "在 iPhone 上管理节点、订阅与本地 VPN（sing-box / Libbox）。发布的是未签名 arm64 IPA，需通过全能签、轻松签、Feather 或 AltStore 签名后安装。",
+      "iconURL": "https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/icons/proxymanager-ios.png",
+      "tintColor": "#007AFF",
+      "version": "1.6.2",
+      "versionDate": "2027-01-02T09:42:30+08:00",
+      "versionDescription": "修复 Packet Tunnel 把日志和缓存写到主应用目录导致扩展无法启动。\n远程规则集不再被 FakeIP cache.db 误判为已缓存。\n内置 geosite-cn、geoip-cn、geosite-ads，启动不必从 GitHub 下载。\n诊断包会记录系统最后断开原因。\n仍为未签名 IPA，安装需保留 Network Extension 和 App Group 权限。",
+      "downloadURL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/ProxyManager-1.6.2-iOS-arm64-unsigned.ipa",
+      "size": 26803859,
+      "versions": [
+        {
+          "version": "1.6.2",
+          "date": "2027-01-02T09:42:30+08:00",
+          "localizedDescription": "修复 Packet Tunnel 把日志和缓存写到主应用目录导致扩展无法启动。\n远程规则集不再被 FakeIP cache.db 误判为已缓存。\n内置 geosite-cn、geoip-cn、geosite-ads，启动不必从 GitHub 下载。\n诊断包会记录系统最后断开原因。\n仍为未签名 IPA，安装需保留 Network Extension 和 App Group 权限。",
+          "downloadURL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/ProxyManager-1.6.2-iOS-arm64-unsigned.ipa",
+          "size": 26803859,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.6.1",
+          "date": "2027-01-02T01:10:47+08:00",
+          "localizedDescription": "诊断包补齐隧道日志、规则命中与脱敏配置。\n修复隧道未连上就记录启动成功，以及启动中重复启动。\n首页改为 Shadowrocket 布局，未连接时可固定选节点并自动测延迟。\n仍为未签名 IPA，安装需保留 Network Extension 权限。",
+          "downloadURL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.1/ProxyManager-1.6.1-iOS-arm64-unsigned.ipa",
+          "size": 26545473,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "1.6.0",
+          "date": "2027-01-02T00:19:48+08:00",
+          "localizedDescription": "新增原生 iOS App 与 Packet Tunnel VPN（内置 Libbox）。\n支持导入 Shadowrocket 配置与节点链接，并新增进程内 GOST Relay 桥接（TCP）。\n附带未签名 arm64 IPA，需通过全能签等工具签名后安装。",
+          "downloadURL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.0/ProxyManager-1.6.0-iOS-arm64-unsigned.ipa",
+          "size": 26447114,
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ],
+  "news": [
+    {
+      "title": "ProxyManager 1.6.2",
+      "identifier": "proxymanager-ios-1.6.2",
+      "caption": "修复 Packet Tunnel 把日志和缓存写到主应用目录导致扩展无法启动。",
+      "date": "2027-01-02T09:42:30+08:00",
+      "tintColor": "#007AFF",
+      "notify": true,
+      "appID": "com.lwl.ProxyManager"
+    },
+    {
+      "title": "ProxyManager 1.6.1",
+      "identifier": "proxymanager-ios-1.6.1",
+      "caption": "诊断包补齐隧道日志、规则命中与脱敏配置。",
+      "date": "2027-01-02T01:10:47+08:00",
+      "tintColor": "#007AFF",
+      "notify": true,
+      "appID": "com.lwl.ProxyManager"
+    },
+    {
+      "title": "ProxyManager 1.6.0",
+      "identifier": "proxymanager-ios-1.6.0",
+      "caption": "新增原生 iOS App 与 Packet Tunnel VPN（内置 Libbox）。",
+      "date": "2027-01-02T00:19:48+08:00",
+      "tintColor": "#007AFF",
+      "notify": true,
+      "appID": "com.lwl.ProxyManager"
+    }
+  ]
+}
