@@ -2,34 +2,34 @@
   "schemaVersion": 1,
   "app": "ProxyManager",
   "bundleId": "com.lwl.ProxyManager",
-  "version": "1.6.2",
-  "build": "69",
-  "tag": "v1.6.2",
-  "title": "ProxyManager v1.6.2",
-  "notes": "- 修复 iOS Packet Tunnel 把日志和缓存写到主应用目录，扩展无法写入而启动失败的问题。\n- 远程规则集不再因为 FakeIP 生成的 cache.db 被误判为已缓存。\n- 将 geosite-cn、geoip-cn、geosite-ads 打进应用和隧道扩展，国内直连和广告拦截不必在启动时从 GitHub 下载。\n- 诊断包会记录系统的最后断开原因，便于区分签名权限问题和扩展内部启动失败。\n- 仍为未签名 IPA；安装仍需要能保留 Network Extension 和 App Group 权限的签名方式。GOST UDP/QUIC 仍未实现。",
+  "version": "1.6.3",
+  "build": "70",
+  "tag": "v1.6.3",
+  "title": "ProxyManager v1.6.3",
+  "notes": "- 主应用和 Packet Tunnel 扩展支持运行时自动选择签名实际授予的 App Group（优先 `group.com.lwl.ProxyManager`，不可用时按确定顺序回退到描述文件里可打开的组）。\n- 启动 VPN 时改为从内嵌 `PacketTunnel.appex/Info.plist` 读取 `providerBundleIdentifier`，不再写死。\n- 诊断包新增实际选中的 App Group 与回退状态记录。\n- 同步更新全能签软件源 `ios-source.json`。\n- 说明：仍为未签名 IPA；如果重签时扩展的签名身份与 `Info.plist` Bundle ID 不一致，仍可能触发系统代码 12（`pluginFailed`）。",
   "prerelease": false,
-  "publishedAt": "2027-01-02T01:41:24Z",
-  "sourceCommit": "58e2714",
+  "publishedAt": "2027-01-02T03:42:51Z",
+  "sourceCommit": "e746d6e",
   "minSystemVersion": "14.0",
-  "releasePageURL": "https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.6.2",
-  "sha256URL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/ProxyManager-1.6.2.sha256",
+  "releasePageURL": "https://github.com/lwllvyb/proxy_manager_release/releases/tag/v1.6.3",
+  "sha256URL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.3/ProxyManager-1.6.3.sha256",
   "assets": [
     {
-      "name": "ProxyManager-1.6.2-arm64.zip",
+      "name": "ProxyManager-1.6.3-arm64.zip",
       "kind": "zip",
       "arch": "arm64",
-      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/ProxyManager-1.6.2-arm64.zip",
-      "size": 39872503,
-      "sha256": "03b414ffa91593af878ee9576f07012211c131bd0a974c04e9d7cd5bb4a3fe3b",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.3/ProxyManager-1.6.3-arm64.zip",
+      "size": 39793677,
+      "sha256": "3cf197feb3becd22907d6d108bf6b93a5c3616e3b3921563a7d0fc907aaac3f6",
       "os": "darwin"
     },
     {
-      "name": "ProxyManager-1.6.2-arm64.dmg",
+      "name": "ProxyManager-1.6.3-arm64.dmg",
       "kind": "dmg",
       "arch": "arm64",
-      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/ProxyManager-1.6.2-arm64.dmg",
-      "size": 45610727,
-      "sha256": "42341aab3c719c3725c2e6009575cb82d34066bafcfd4578df20261edcb50eb6",
+      "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.3/ProxyManager-1.6.3-arm64.dmg",
+      "size": 45621269,
+      "sha256": "6f243b191e9547ab51f1e491f4c5dc2a5ff6a5ceba795fc7230498cc0a9e70fa",
       "os": "darwin"
     }
   ],
@@ -37,21 +37,21 @@
     "installScriptURL": "https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/install_linux.sh",
     "assets": [
       {
-        "name": "proxymanager-1.6.2-linux-amd64.tar.gz",
+        "name": "proxymanager-1.6.3-linux-amd64.tar.gz",
         "kind": "tar.gz",
         "arch": "amd64",
-        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/proxymanager-1.6.2-linux-amd64.tar.gz",
-        "size": 3182557,
-        "sha256": "0257a1ce0c8f1b8d77113cf44a60efe2412af33361d2f96e42ada4d7bbac8115",
+        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.3/proxymanager-1.6.3-linux-amd64.tar.gz",
+        "size": 3182563,
+        "sha256": "58117eb28bf6912a8d29c16e15e568d9f05818293d5e20f9fde83f279a30bb54",
         "os": "linux"
       },
       {
-        "name": "proxymanager-1.6.2-linux-arm64.tar.gz",
+        "name": "proxymanager-1.6.3-linux-arm64.tar.gz",
         "kind": "tar.gz",
         "arch": "arm64",
-        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/proxymanager-1.6.2-linux-arm64.tar.gz",
-        "size": 2905190,
-        "sha256": "79055134037d3fb0126005bff3068f0cfb323028115f551d569d6c4579a9460f",
+        "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.3/proxymanager-1.6.3-linux-arm64.tar.gz",
+        "size": 2905194,
+        "sha256": "b26ebdc6039cdf1014ad550ef052dd70bda01eff3b4d9b0991854dad8d2e5322",
         "os": "linux"
       }
     ]
@@ -64,9 +64,9 @@
           "name": "xray-darwin-arm64.zip",
           "kind": "zip",
           "arch": "arm64",
-          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/xray-darwin-arm64.zip",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.3/xray-darwin-arm64.zip",
           "size": 10524875,
-          "sha256": "03d4c9e5556d264dec360178a5aaabc658e993127b9291e479f2d0980e728587"
+          "sha256": "6489f0e37bbc7e191b8310fe0a407fb9b112efa1408805601f39e3ae34fbc88d"
         }
       ]
     },
@@ -77,9 +77,9 @@
           "name": "gost-darwin-arm64.zip",
           "kind": "zip",
           "arch": "arm64",
-          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/gost-darwin-arm64.zip",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.3/gost-darwin-arm64.zip",
           "size": 11581736,
-          "sha256": "2530c3d272e50b1c63caa4f93391258edc36a83dac40aea277d5588fd0bb5ea7"
+          "sha256": "9635f858af5ec3c10fb13dc0c4ce1d650d194a58fc0d81fc0fc46df6226b70ae"
         }
       ]
     },
@@ -90,9 +90,9 @@
           "name": "sing-box-darwin-arm64.zip",
           "kind": "zip",
           "arch": "arm64",
-          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/sing-box-darwin-arm64.zip",
+          "url": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.3/sing-box-darwin-arm64.zip",
           "size": 12532669,
-          "sha256": "fe849e3b632483404419364f6e1cbcb321bf6b0ed64c76a539d4ccc921ca8b58"
+          "sha256": "ec1553cee909e2307daac55c86b33ef4bcd17c33a628fa211d80c7e7e97d13b8"
         }
       ]
     }

@@ -14,12 +14,20 @@
       "localizedDescription": "在 iPhone 上管理节点、订阅与本地 VPN（sing-box / Libbox）。发布的是未签名 arm64 IPA，需通过全能签、轻松签、Feather 或 AltStore 签名后安装。",
       "iconURL": "https://raw.githubusercontent.com/lwllvyb/proxy_manager_release/main/icons/proxymanager-ios.png",
       "tintColor": "#007AFF",
-      "version": "1.6.2",
-      "versionDate": "2027-01-02T09:42:30+08:00",
-      "versionDescription": "修复 Packet Tunnel 把日志和缓存写到主应用目录导致扩展无法启动。\n远程规则集不再被 FakeIP cache.db 误判为已缓存。\n内置 geosite-cn、geoip-cn、geosite-ads，启动不必从 GitHub 下载。\n诊断包会记录系统最后断开原因。\n仍为未签名 IPA，安装需保留 Network Extension 和 App Group 权限。",
-      "downloadURL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.2/ProxyManager-1.6.2-iOS-arm64-unsigned.ipa",
-      "size": 26803859,
+      "version": "1.6.3",
+      "versionDate": "2027-01-02T11:42:52+08:00",
+      "versionDescription": "- 主应用和 Packet Tunnel 扩展支持运行时自动选择签名实际授予的 App Group（优先 `group.com.lwl.ProxyManager`，不可用时按确定顺序回退到描述文件里可打开的组）。\n- 启动 VPN 时改为从内嵌 `PacketTunnel.appex/Info.plist` 读取 `providerBundleIdentifier`，不再写死。\n- 诊断包新增实际选中的 App Group 与回退状态记录。\n- 同步更新全能签软件源 `ios-source.json`。\n- 说明：仍为未签名 IPA；如果重签时扩展的签名身份与 `Info.plist` Bundle ID 不一致，仍可能触发系统代码 12（`pluginFailed`）。",
+      "downloadURL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.3/ProxyManager-1.6.3-iOS-arm64-unsigned.ipa",
+      "size": 26822745,
       "versions": [
+        {
+          "version": "1.6.3",
+          "date": "2027-01-02T11:42:52+08:00",
+          "localizedDescription": "- 主应用和 Packet Tunnel 扩展支持运行时自动选择签名实际授予的 App Group（优先 `group.com.lwl.ProxyManager`，不可用时按确定顺序回退到描述文件里可打开的组）。\n- 启动 VPN 时改为从内嵌 `PacketTunnel.appex/Info.plist` 读取 `providerBundleIdentifier`，不再写死。\n- 诊断包新增实际选中的 App Group 与回退状态记录。\n- 同步更新全能签软件源 `ios-source.json`。\n- 说明：仍为未签名 IPA；如果重签时扩展的签名身份与 `Info.plist` Bundle ID 不一致，仍可能触发系统代码 12（`pluginFailed`）。",
+          "downloadURL": "https://github.com/lwllvyb/proxy_manager_release/releases/download/v1.6.3/ProxyManager-1.6.3-iOS-arm64-unsigned.ipa",
+          "size": 26822745,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "1.6.2",
           "date": "2027-01-02T09:42:30+08:00",
@@ -48,6 +56,15 @@
     }
   ],
   "news": [
+    {
+      "title": "ProxyManager 1.6.3",
+      "identifier": "proxymanager-ios-1.6.3",
+      "caption": "- 主应用和 Packet Tunnel 扩展支持运行时自动选择签名实际授予的 App Group（优先 `group.com.lwl.ProxyManager`，不可用时按确定顺序回退到描述文件里可打开的组）。",
+      "date": "2027-01-02T11:42:52+08:00",
+      "tintColor": "#007AFF",
+      "notify": true,
+      "appID": "com.lwl.ProxyManager"
+    },
     {
       "title": "ProxyManager 1.6.2",
       "identifier": "proxymanager-ios-1.6.2",
